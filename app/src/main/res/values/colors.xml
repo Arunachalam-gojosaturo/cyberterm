@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cyber_green">#00FF88</color>
+    <color name="cyber_green_dim">#00CC66</color>
+    <color name="cyber_green_dark">#003d1f</color>
+    <color name="cyber_cyan">#00D4FF</color>
+    <color name="cyber_cyan_dim">#0099BB</color>
+    <color name="cyber_red">#FF2020</color>
+    <color name="cyber_amber">#F59E0B</color>
+    <color name="cyber_bg">#000D0A</color>
+    <color name="cyber_bg_mid">#001A10</color>
+    <color name="cyber_bg_surface">#0A1A12</color>
+    <color name="cyber_bg_elevated">#0D2018</color>
+    <color name="cyber_drawer_bg">#050F08</color>
+    <color name="cyber_text_primary">#00FF88</color>
+    <color name="cyber_text_secondary">#00AA55</color>
+    <color name="cyber_text_dim">#006633</color>
+    <color name="cyber_text_white">#CCFFE8</color>
+    <color name="cyber_border">#00FF8833</color>
+    <color name="cyber_border_bright">#00FF88AA</color>
+    <color name="cyber_session_active">#1A00FF88</color>
+    <color name="cyber_session_inactive">#00000000</color>
+    <color name="cyber_keys_bg">#020E08</color>
+    <color name="cyber_keys_text">#00FF88</color>
+    <color name="cyber_keys_active_text">#00D4FF</color>
+    <color name="cyber_keys_active_bg">#003322</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red_400">#FFEF5350</color>
+    <color name="grey_500">#FF9E9E9E</color>
+</resources>

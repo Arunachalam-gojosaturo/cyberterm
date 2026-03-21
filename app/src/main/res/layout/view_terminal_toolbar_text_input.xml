@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@color/cyber_keys_bg"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="8dp">
+
+    <!-- Prompt prefix -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="▸ "
+        android:textColor="@color/cyber_green"
+        android:textSize="14sp"
+        android:fontFamily="monospace"/>
+
+    <!-- Input field -->
+    <EditText
+        android:id="@+id/terminal_toolbar_text_input"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@null"
+        android:textColor="@color/cyber_text_white"
+        android:textColorHint="@color/cyber_text_dim"
+        android:hint="enter command..."
+        android:textSize="13sp"
+        android:fontFamily="monospace"
+        android:inputType="textNoSuggestions"
+        android:imeOptions="actionSend"
+        android:singleLine="true"
+        android:cursorVisible="true"/>
+
+</LinearLayout>

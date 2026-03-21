@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CyberTerm.Splash" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:windowBackground">@color/cyber_bg</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:statusBarColor">@color/cyber_bg</item>
+        <item name="android:navigationBarColor">@color/cyber_bg</item>
+    </style>
+    <style name="Theme.TermuxApp.Light.DarkActionBar"    parent="Theme.BaseActivity.Light.DarkActionBar"/>
+    <style name="Theme.TermuxApp.Light.NoActionBar"      parent="Theme.BaseActivity.Light.NoActionBar"/>
+    <style name="Theme.TermuxApp.DayNight.DarkActionBar" parent="Theme.BaseActivity.DayNight.DarkActionBar"/>
+    <style name="Theme.TermuxApp.DayNight.NoActionBar"   parent="Theme.BaseActivity.DayNight.NoActionBar"/>
+    <style name="Theme.TermuxActivity.DayNight.NoActionBar" parent="Theme.TermuxApp.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cyber_green</item>
+        <item name="colorPrimaryVariant">@color/cyber_green_dark</item>
+        <item name="android:windowBackground">@color/cyber_bg</item>
+        <item name="android:statusBarColor">@color/cyber_bg</item>
+        <item name="android:navigationBarColor">@color/cyber_bg</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+        <item name="android:windowAllowReturnTransitionOverlap">true</item>
+        <item name="android:windowAllowEnterTransitionOverlap">true</item>
+        <item name="buttonBarButtonStyle">@style/TermuxActivity.Drawer.ButtonBarStyle.Light</item>
+        <item name="termuxActivityDrawerBackground">@color/cyber_drawer_bg</item>
+        <item name="termuxActivityDrawerImageTint">@color/cyber_green</item>
+        <item name="extraKeysButtonTextColor">@color/cyber_keys_text</item>
+        <item name="extraKeysButtonActiveTextColor">@color/cyber_cyan</item>
+        <item name="extraKeysButtonBackgroundColor">@color/cyber_keys_bg</item>
+        <item name="extraKeysButtonActiveBackgroundColor">@color/cyber_keys_active_bg</item>
+    </style>
+    <style name="CyberTerm.Drawer.ButtonStyle" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/cyber_green</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="rippleColor">@color/cyber_green_dark</item>
+    </style>
+</resources>

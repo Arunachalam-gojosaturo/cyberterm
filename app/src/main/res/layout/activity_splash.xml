@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cyber_bg">
+
+    <!-- Matrix rain canvas placeholder (drawn in Java) -->
+    <com.termux.app.activities.MatrixRainView
+        android:id="@+id/matrix_rain"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <!-- Center content -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Logo text -->
+        <TextView
+            android:id="@+id/splash_logo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⬡"
+            android:textColor="@color/cyber_green"
+            android:textSize="64sp"
+            android:alpha="0"/>
+
+        <!-- App name -->
+        <TextView
+            android:id="@+id/splash_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CYBERTERM"
+            android:textColor="@color/cyber_green"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.25"
+            android:alpha="0"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/splash_subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="by gojosaturo"
+            android:textColor="@color/cyber_text_secondary"
+            android:textSize="12sp"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.15"
+            android:alpha="0"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Boot status -->
+        <TextView
+            android:id="@+id/splash_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="@color/cyber_cyan"
+            android:textSize="11sp"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:layout_marginTop="32dp"/>
+
+        <!-- Progress bar (hacker style) -->
+        <TextView
+            android:id="@+id/splash_progress"
+            android:layout_width="220dp"
+            android:layout_height="wrap_content"
+            android:text="[                    ] 0%"
+            android:textColor="@color/cyber_green"
+            android:textSize="12sp"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+
+    <!-- Bottom signature -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:text="uid=0(root) | arch linux | hyprland"
+        android:textColor="@color/cyber_text_dim"
+        android:textSize="10sp"
+        android:fontFamily="monospace"
+        android:gravity="center"
+        android:paddingBottom="24dp"/>
+
+</FrameLayout>

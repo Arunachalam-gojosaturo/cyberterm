@@ -1,0 +1,36 @@
+/usr/bin/bash -c "cat > app/src/main/res/drawable/ic_foreground.xml << 'XML'
+<?xml version=\"1.0\" encoding=\"utf-8\"?>
+<vector xmlns:android=\"http://schemas.android.com/apk/res/android\"
+    android:width=\"108dp\"
+    android:height=\"108dp\"
+    android:viewportWidth=\"108\"
+    android:viewportHeight=\"108\">
+
+    <path
+        android:fillColor=\"#00FF88\"
+        android:pathData=\"M54,14 L88,33 L88,71 L54,90 L20,71 L20,33 Z\"
+        android:strokeWidth=\"2\"
+        android:strokeColor=\"#00FF88\"
+        android:fillAlpha=\"0.15\"/>
+
+    <path
+        android:fillColor=\"#00FF88\"
+        android:pathData=\"M54,26 L78,40 L78,68 L54,82 L30,68 L30,40 Z\"
+        android:strokeWidth=\"1.5\"
+        android:strokeColor=\"#00FF88\"
+        android:fillAlpha=\"0.08\"/>
+
+    <path
+        android:fillColor=\"#00FF88\"
+        android:pathData=\"M36,46 L44,54 L36,62\"
+        android:strokeWidth=\"4\"
+        android:strokeColor=\"#00FF88\"
+        android:strokeLineCap=\"round\"
+        android:strokeLineJoin=\"round\"/>
+
+    <path
+        android:fillColor=\"#00FF88\"
+        android:pathData=\"M48,58 L72,58 L72,64 L48,64 Z\"/>
+
+</vector>
+XML"

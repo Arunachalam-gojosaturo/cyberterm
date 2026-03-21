@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@color/cyber_session_inactive"
+    android:paddingStart="14dp"
+    android:paddingEnd="10dp"
+    android:paddingVertical="11dp">
+
+    <TextView
+        android:id="@+id/session_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="▸ "
+        android:textColor="@color/cyber_green"
+        android:textSize="11sp"
+        android:fontFamily="monospace"/>
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/session_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:ellipsize="marquee"
+        android:singleLine="true"
+        android:textColor="@color/cyber_text_white"
+        android:textSize="13sp"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.03"/>
+
+</LinearLayout>

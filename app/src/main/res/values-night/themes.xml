@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TermuxActivity.DayNight.NoActionBar" parent="Theme.TermuxApp.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cyber_green</item>
+        <item name="android:windowBackground">@color/cyber_bg</item>
+        <item name="android:statusBarColor">@color/cyber_bg</item>
+        <item name="android:navigationBarColor">@color/cyber_bg</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+        <item name="buttonBarButtonStyle">@style/TermuxActivity.Drawer.ButtonBarStyle.Light</item>
+        <item name="termuxActivityDrawerBackground">@color/cyber_drawer_bg</item>
+        <item name="termuxActivityDrawerImageTint">@color/cyber_green</item>
+        <item name="extraKeysButtonTextColor">@color/cyber_keys_text</item>
+        <item name="extraKeysButtonActiveTextColor">@color/cyber_cyan</item>
+        <item name="extraKeysButtonBackgroundColor">@color/cyber_keys_bg</item>
+        <item name="extraKeysButtonActiveBackgroundColor">@color/cyber_keys_active_bg</item>
+    </style>
+</resources>
