@@ -1,5 +1,5 @@
 <div align="center">
-
+    
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0800,50:2a1f00,100:0a0800&height=160&section=header&text=⬡%20CYBERTERM&fontSize=64&fontColor=f59e0b&fontAlignY=55&animation=fadeIn&desc=Android%20Terminal%20UI%20Rebuild%20%7C%20v1.0&descSize=15&descAlignY=78&descColor=666666"/>
 
 </div>
